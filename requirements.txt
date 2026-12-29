@@ -5,6 +5,7 @@ PySide2>=5.15
 numpy>=1.20
 matplotlib>=3.3
 nptdms>=1.4
+python-docx>=1.0
 
 # Excel (.xls/.xlsx) 读取（单个 Rust 库同时支持两种格式）
 # Python 3.8 环境请使用 0.4.x（0.5+ 不再提供 cp38 轮子）
